@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SecGear — Cybersecurity &amp; Tech Hardware Store</title>
+  </head>
+  <body>
+    <header>
+      <h1>SecGear Hardware Store</h1>
+      <p>
+        Minimalist catalog for cybersecurity labs, networking, and embedded
+        systems.
+      </p>
+      <nav aria-label="Primary Navigation">
+        <a href="#catalog">Catalog</a> | <a href="#specs">Compare Specs</a> |
+        <a href="#order">Order Form</a> |
+        <a href="#faq">FAQ</a>
+      </nav>
+    </header>
+
+    <hr />
+
+    <main id="catalog">
+      <section>
+        <h2>Featured Hardware</h2>
+
+        <article>
+          <h3>1. Raspberry Pi 5 (8GB RAM)</h3>
+          <figure>
+            <img
+              src="Rasbeery Pi.jpg"
+              alt="Raspberry Pi 5 8GB single-board computer"
+              width="280"
+              height="210"
+              loading="lazy"
+            />
+            <figcaption>Raspberry Pi 5 (8GB RAM)</figcaption>
+          </figure>
+          <p><strong>Price:</strong> &#8377;7,899</p>
+          <p>
+            Compact single-board computer for home labs, local servers, and
+            packet monitoring.
+          </p>
+          <p>
+            Stock Level: <meter value="0.8" min="0" max="1">80%</meter> (80%)
+          </p>
+          <p>Rating: <progress value="4.8" max="5">4.8/5</progress> (4.8/5)</p>
+        </article>
+
+        <hr />
+
+        <article>
+          <h3>2. Dual-Band USB Wi-Fi Adapter</h3>
+          <figure>
+            <img
+              src="Dual Band WiFi Adaptor.jpg"
+              alt="Dual-Band USB 3.0 Wi-Fi adapter with antennas"
+              width="280"
+              height="210"
+              loading="lazy"
+            />
+            <figcaption>Dual-Band USB Wi-Fi Adapter</figcaption>
+          </figure>
+          <p><strong>Price:</strong> &#8377;1,499</p>
+          <p>
+            Supports monitor mode and packet injection for authorized Linux
+            wireless testing.
+          </p>
+          <p>
+            Stock Level: <meter value="0.4" min="0" max="1">40%</meter> (40%)
+          </p>
+          <p>Rating: <progress value="4.5" max="5">4.5/5</progress> (4.5/5)</p>
+        </article>
+
+        <hr />
+
+        <article>
+          <h3>3. FIDO2 USB-C Security Key</h3>
+          <figure>
+            <img
+              src="FIDO2 USB-C Security Key.jpg"
+              alt="FIDO2 USB-C hardware security key"
+              width="280"
+              height="210"
+              loading="lazy"
+            />
+            <figcaption>FIDO2 USB-C Security Key</figcaption>
+          </figure>
+          <p><strong>Price:</strong> &#8377;2,999</p>
+          <p>
+            Phishing-resistant two-factor authentication key compatible with
+            major platforms.
+          </p>
+          <p>
+            Stock Level: <meter value="0.9" min="0" max="1">90%</meter> (90%)
+          </p>
+          <p>Rating: <progress value="4.9" max="5">4.9/5</progress> (4.9/5)</p>
+        </article>
+      </section>
+
+      <hr />
+
+      <section id="specs">
+        <h2>Specifications Comparison</h2>
+        <table border="1" cellpadding="8" cellspacing="0">
+          <caption>
+            Quick comparison of available lab hardware
+          </caption>
+          <thead>
+            <tr>
+              <th>Product</th>
+              <th>Interface / CPU</th>
+              <th>OS Compatibility</th>
+              <th>Price (&#8377;)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Raspberry Pi 5 (8GB)</td>
+              <td>Quad-Core Cortex-A76</td>
+              <td>Linux / Debian</td>
+              <td>7,899</td>
+            </tr>
+            <tr>
+              <td>Dual-Band Wi-Fi Adapter</td>
+              <td>USB 3.0 (2.4 / 5 GHz)</td>
+              <td>Kali / Ubuntu / Windows</td>
+              <td>1,499</td>
+            </tr>
+            <tr>
+              <td>FIDO2 Security Key</td>
+              <td>USB-C / NFC</td>
+              <td>Cross-Platform</td>
+              <td>2,999</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="3"><strong>Bundle Offer (All 3 Items)</strong></td>
+              <td><strong>11,499</strong></td>
+            </tr>
+          </tfoot>
+        </table>
+      </section>
+
+      <hr />
+
+      <section id="order">
+        <h2>Place an Order Request</h2>
+        <form action="#" method="post">
+          <fieldset>
+            <legend>Customer Details</legend>
+
+            <p>
+              <label for="fullname">Full Name *</label><br />
+              <input
+                type="text"
+                id="fullname"
+                name="fullname"
+                placeholder="e.g., Rohan Verma"
+                required
+              />
+            </p>
+
+            <p>
+              <label for="email">Email Address *</label><br />
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="name@example.com"
+                required
+              />
+            </p>
+
+            <p>
+              <label for="phone">Mobile Number (10 digits) *</label><br />
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                pattern="[0-9]{10}"
+                placeholder="9876543210"
+                required
+              />
+            </p>
+          </fieldset>
+
+          <fieldset>
+            <legend>Order Preferences</legend>
+
+            <p>
+              <label for="product">Select Product *</label><br />
+              <select id="product" name="product" required>
+                <option value="">-- Choose an item --</option>
+                <option value="pi5">Raspberry Pi 5 (8GB) — &#8377;7,899</option>
+                <option value="wifi">
+                  Dual-Band USB Wi-Fi Adapter — &#8377;1,499
+                </option>
+                <option value="fido2">
+                  FIDO2 USB-C Security Key — &#8377;2,999
+                </option>
+                <option value="bundle">
+                  Complete Lab Bundle — &#8377;11,499
+                </option>
+              </select>
+            </p>
+
+            <p>
+              <label for="qty">Quantity (1–10)</label><br />
+              <input
+                type="number"
+                id="qty"
+                name="qty"
+                min="1"
+                max="10"
+                value="1"
+              />
+            </p>
+
+            <p>
+              <label for="pincode">Delivery PIN Code (6 digits) *</label><br />
+              <input
+                type="text"
+                id="pincode"
+                name="pincode"
+                pattern="[0-9]{6}"
+                placeholder="462001"
+                required
+              />
+            </p>
+
+            <p>
+              <label>Payment Mode</label><br />
+              <input type="radio" id="upi" name="payment" value="upi" checked />
+              <label for="upi">UPI</label><br />
+              <input type="radio" id="cod" name="payment" value="cod" />
+              <label for="cod">Cash on Delivery</label>
+            </p>
+
+            <p>
+              <label for="notes">Delivery Instructions (Optional)</label><br />
+              <textarea
+                id="notes"
+                name="notes"
+                rows="3"
+                cols="40"
+                placeholder="Landmark or preferred delivery time..."
+              ></textarea>
+            </p>
+          </fieldset>
+
+          <p>
+            <button type="submit">Submit Order Request</button>
+            <button type="reset">Reset Form</button>
+          </p>
+        </form>
+      </section>
+
+      <hr />
+
+      <section id="faq">
+        <h2>Frequently Asked Questions</h2>
+        <details>
+          <summary>Do these products come with a warranty?</summary>
+          <p>
+            Yes, all listed hardware includes a standard 1-year manufacturer
+            replacement warranty.
+          </p>
+        </details>
+        <details>
+          <summary>Are student discounts available?</summary>
+          <p>
+            Students can apply with a valid college email ID during order
+            confirmation for a 5% discount.
+          </p>
+        </details>
+        <details>
+          <summary>How long does shipping take?</summary>
+          <p>Standard shipping takes 3–5 business days across India.</p>
+        </details>
+      </section>
+    </main>
+
+    <hr />
+
+    <aside>
+      <h3>Categories</h3>
+      <ul>
+        <li>Single-Board Computers</li>
+        <li>Wireless Adapters</li>
+        <li>Hardware Security Keys</li>
+        <li>Cables &amp; Enclosures</li>
+      </ul>
+
+      <h3>Quick Tip</h3>
+      <p>
+        Use the <strong>Complete Lab Bundle</strong> to save &#8377;898 compared
+        to buying each item separately.
+      </p>
+    </aside>
+
+    <hr />
+
+    <footer>
+      <p>Minor HTML Project by me</p>
+      <p>Made By Love &hearts; From Subham</p>
+      <p>Just Having Fun With HTML5</p>
+    </footer>
+  </body>
+</html>
